@@ -11,8 +11,8 @@ Fintech trading apps receive thousands of user reviews every week, making it dif
 
 ## Key Findings & Recommendations
 - Out of 600 app users, 24.67% stopped using the platform, costing ₹223K in lost monthly brokerage fees.
-- Chart glitches and UI bugs caused ₹68K in lost revenue—nearly three times more than any other issue—followed by slow order execution (₹26K) and brokerage fees (₹24K). What to do: Focus engineering work on fixing chart crashes and order delays during busy market hours before building new app features.
-- In the A/B test, giving unhappy users a Zero Brokerage Pass cut their churn rate from 58.5% down to 31.7% (a 26.86% drop), with Mumbai (₹59K), Pune (₹46K), and Raipur (₹37K) seeing the biggest losses. What to do: Automatically offer a free 30-day Zero Brokerage Pass to active traders right after they report a chart glitch or order issue.
+- Chart glitches and UI bugs caused ₹68K in lost revenue—nearly three times more than any other issue—followed by slow order execution (₹26K) and brokerage fees (₹24K). Recommendation: Focus engineering work on fixing chart crashes and order delays during busy market hours before building new app features.
+- In the A/B test, giving unhappy users a Zero Brokerage Pass cut their churn rate from 58.5% down to 31.7% (a 26.86% drop), with Mumbai (₹59K), Pune (₹46K), and Raipur (₹37K) seeing the biggest losses. Recommendation: Automatically offer a free 30-day Zero Brokerage Pass to active traders right after they report a chart glitch or order issue.
 
 ## Dashboard
 ![Power BI Dashboard](dashboard_overview.png)
