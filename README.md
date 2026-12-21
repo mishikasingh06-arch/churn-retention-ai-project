@@ -17,4 +17,4 @@ Fintech trading apps receive thousands of user reviews every week, making it dif
 
 ## Dashboard & Visuals
 ![Power BI Dashboard](dashboard_overview.png)
-![A/B Test Results](ab_test_retention.png)
+
