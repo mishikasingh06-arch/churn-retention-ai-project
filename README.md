@@ -15,5 +15,5 @@ Fintech trading apps receive thousands of user reviews every week, making it dif
 - In the A/B test, giving unhappy users a **Zero Brokerage Pass** cut their churn rate from **58.5%** down to **31.7%** (a **26.86%** drop), with **Mumbai (₹59K)**, **Pune (₹46K)**, and **Raipur (₹37K)** seeing the biggest losses. **Recommendation:** Automatically offer a free 30-day Zero Brokerage Pass to active traders right after they report a chart glitch or order issue.
 
 ## Dashboard
-![Power BI Dashboard](dashboard_overview.png)
+![Power BI Dashboard](dashboard.png)
 
